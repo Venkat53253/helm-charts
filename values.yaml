@@ -1,5 +1,5 @@
 deployment:
-  replicas: 4
+  replicas: 10
   imageVersion: stable-otel
 service:
   targetPort: 80
